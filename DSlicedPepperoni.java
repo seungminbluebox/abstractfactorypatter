@@ -1,6 +1,6 @@
 package pizzaAbstractFactory;
 
-public class SlicedPepperoni implements Pepperoni {
+public class DSlicedPepperoni implements CPepperoni {
 	@Override
 	public String toString() {
 		return "Sliced Pepperoni";

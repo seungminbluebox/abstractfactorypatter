@@ -1,10 +1,10 @@
 package pizzaAbstractFactory;
 
-public abstract class PizzaStore {
-	public abstract Pizza createPizza(String type); // factory method
-	
-	public Pizza orderPizza(String type) {
-		Pizza pizza = createPizza(type);
+public abstract class SPizzaStore {
+	public abstract PPizza createPizza(String type); // factory method
+
+	public PPizza orderPizza(String type) {
+		PPizza pizza = createPizza(type);
 		System.out.println("---- Making a " + pizza.getName() + " ----");
 		pizza.prepare();
 		pizza.bake();

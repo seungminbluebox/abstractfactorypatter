@@ -1,8 +1,8 @@
 package pizzaAbstractFactory;
 
-public class Eggplant implements Veggies {
+public class DGarlic implements CVeggies {
 	@Override
 	public String toString() {
-		return "EggPlant";
+		return "Garlic";
 	}
 }

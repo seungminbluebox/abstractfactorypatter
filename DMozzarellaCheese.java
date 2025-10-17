@@ -1,6 +1,6 @@
 package pizzaAbstractFactory;
 
-public class MozzarellaCheese implements Cheese {
+public class DMozzarellaCheese implements CCheese {
 	@Override
 	public String toString() {
 		return "Shredded Mozzarella Cheese";

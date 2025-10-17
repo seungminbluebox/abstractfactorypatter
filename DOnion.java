@@ -1,8 +1,8 @@
 package pizzaAbstractFactory;
 
-public class MarinaraSauce implements Sauce {
+public class DOnion implements CVeggies {
 	@Override
 	public String toString() {
-		return "Marinara Sauce";
+		return "Onion";
 	}
 }

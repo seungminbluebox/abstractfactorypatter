@@ -1,5 +1,5 @@
 package pizzaAbstractFactory;
 
-public interface Sauce {
+public interface CVeggies {
 	String toString();
 }

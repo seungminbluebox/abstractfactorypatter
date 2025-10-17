@@ -1,5 +1,5 @@
 package pizzaAbstractFactory;
 
-public interface Pepperoni {
+public interface CCheese {
 	String toString();
 }
